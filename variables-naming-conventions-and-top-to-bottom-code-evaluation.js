@@ -24,9 +24,15 @@ Things to reflect on:
   
 */
 
-let a = "Alice";
-let b = 5;
-let c = 20;
-let d = a + " bought " + b + " items for $" + c + ".";
+let customerName = "Alice";
+let itemsCount = 5;
+let itemPrice = 4;
 
-console.log(d);
+let totalCost = itemsCount * itemPrice;
+let taxRate = 0.05;
+let taxAmount = totalCost * taxRate;
+let grandTotal = totalCost + taxAmount;
+
+let receiptMessage = customerName + " bought " + itemsCount + " items for a subtotal of $ " + totalCost + ", tax of $" + taxAmount + ", and a grand total of $" + grandTotal + ".";
+
+console.log(receiptMessage);
